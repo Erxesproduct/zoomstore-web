@@ -29,8 +29,10 @@ function assertImagesAreWebp() {
   if (nonWebp.length > 0) {
     throw new Error(`Found non-WebP files under public/images: ${nonWebp.slice(0, 5).join(", ")}`);
   }
-  if (!fs.existsSync(path.join(publicDir, "images/scenes/hero-zoom.webp"))) {
-    throw new Error("Missing public/images/scenes/hero-zoom.webp");
+  for (const sc of ["hero-zoom.webp", "aerial-frame.webp", "creator-bts.webp", "studio-warm.webp"]) {
+    if (!fs.existsSync(path.join(publicDir, "images/scenes", sc))) {
+      throw new Error(`Missing public/images/scenes/${sc}`);
+    }
   }
   const catalog = JSON.parse(fs.readFileSync(path.join(process.cwd(), "src/data/catalog.json"), "utf8"));
   let missing = 0;

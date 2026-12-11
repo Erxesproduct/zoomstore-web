@@ -17,11 +17,8 @@ export default function StudioPage() {
   return (
     <>
       <section
-        className="zm-section"
+        className="zm-section zm-warm-studio"
         style={{
-          background:
-            "radial-gradient(ellipse 60% 55% at 80% 18%, rgba(243, 166, 74, 0.2), transparent 62%), var(--navy)",
-          color: "#ffffff",
           paddingTop: 54,
         }}
       >
@@ -96,8 +93,8 @@ export default function StudioPage() {
               }}
             >
               <img
-                src="/images/scenes/hero-zoom.webp"
-                alt="Zoom Store Studio Environment"
+                src="/images/scenes/studio-warm.webp"
+                alt="Zoom Store Warm Tungsten Studio Environment"
                 style={{ width: "100%", height: "100%", objectFit: "cover" }}
               />
             </div>
