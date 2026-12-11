@@ -1,0 +1,4766 @@
+{
+  "importedAt": "2026-12-11T07:26:45.199Z",
+  "source": "https://zoomstore.mn",
+  "shopId": 16682,
+  "shop": {
+    "name": "Zoom Store",
+    "logo": "/images/media/4e12aba097aafd.webp",
+    "description": "DJI, BENRO брэндийн албан ёсны борлуулагч, Фото болон видео камер, дрон тэдгээрийн дагалдах хэрэгсэл, тоног төхөөрөмжийн худалдаа, гэрэл зургийн студи түрээсийн үйлчилгээ.",
+    "phone": "77179922",
+    "email": "zoomstore.mn@gmail.com",
+    "address": "БГД, 24-р хороо, Нарны гүүрний баруун урд 4б байр.",
+    "facebookUrl": "https://www.facebook.com/zoomstore.mn",
+    "instagramUrl": "https://www.instagram.com/zoomstore.mn",
+    "deliveryRule": "Захиалга хийгдэж төлбөр төлөгдсөнөөс хойш 500.000₮ өөс дээшхи худалдан авалт 24-48 цагийн дотор таны гарт ҮНЭГҮЙ хүргэгдэнэ. Орон нутагт авах хүргэлтийг унаанд дайж өгөх бөгөөд, шуудан, галт тэрэгний тээшээр авч байгаа тохиолдолд тэдгээрийн зардлыг урьдчилж авна. 500.000₮ өөс доошхи худалдан авалт хот дотор 10.000₮ ийн хөлстэй хүргэгдэнэ.  Хүргэлт хийлгэх хаягийг манай дэлгүүрээс холбогдон тодруулснаар таны худалдан авсан бүтээгдэхүүн хүргэлтээр гаргана.",
+    "paymentRule": "Төлбөрийг бүрэн шилжүүлснээр захиалга баталгаажна. Та төлбөрийн утга дээр утасны дугаар, системээс өгсөн кодыг бичээрэй",
+    "termsOfService": "Та хүргэлт хүлээж авснаас хойш 24 цагийн дотор захиалгаа буцаах эсвэл өөр байгаа загвараар солих боломжтой. Буцаалтыг зөвхөн манай дэлгүүр дээр өөрийн биеэр хүлээлгэн өгч солиулж болно. Бараа солиход дагалдах хайрцаг сав, баглаа боодол зэрэг нь бүрэн байх ёстойг анхаарна уу. Сайт дээрх бараанууд НӨАТ тооцоогүй үнэ бичигдсэн, Та НӨАТ-тэй худалдан авалт хийх бол 77179922 дугаараар холбогдоно уу."
+  },
+  "about": {
+    "title": "Zoom Store — The Creator Universe",
+    "body": "DJI, BENRO брэндийн албан ёсны борлуулагч, Фото болон видео камер, дрон тэдгээрийн дагалдах хэрэгсэл, тоног төхөөрөмжийн худалдаа, гэрэл зургийн студи түрээсийн үйлчилгээ.",
+    "image": null
+  },
+  "stats": {
+    "totalProducts": 107,
+    "inStockProducts": 85,
+    "saleProducts": 8,
+    "djiCount": 44,
+    "benroCount": 0,
+    "droneWorldCount": 45,
+    "cameraWorldCount": 44,
+    "filmmakingWorldCount": 21,
+    "studioWorldCount": 16,
+    "totalCategories": 7,
+    "totalBrands": 11,
+    "totalVideos": 20,
+    "totalArticles": 0
+  },
+  "bestsellerIds": [
+    427022,
+    585800,
+    367851,
+    411786,
+    367846,
+    379083,
+    799803,
+    705950,
+    328542,
+    585781,
+    411784,
+    628276,
+    367853,
+    585812,
+    628275,
+    367852,
+    407898,
+    379091,
+    883605,
+    883599
+  ],
+  "banners": [
+    {
+      "id": 22820,
+      "title": "New banner",
+      "image": "/images/media/ec494325ac800b.webp",
+      "position": "home_top",
+      "url": null
+    }
+  ],
+  "categories": [
+    {
+      "id": 228062,
+      "name": "DJI Брэндийн бүтээгдэхүүн",
+      "image": "/images/products/6530e7064f48d2.webp",
+      "count": 18,
+      "children": [
+        {
+          "id": 228084,
+          "name": "DJI Drone",
+          "count": 4
+        },
+        {
+          "id": 228083,
+          "name": "DJI Osmo Pocket 3",
+          "count": 0
+        },
+        {
+          "id": 265576,
+          "name": "DJI Osmo 360",
+          "count": 2
+        },
+        {
+          "id": 228081,
+          "name": "DJI Mic",
+          "count": 2
+        },
+        {
+          "id": 228080,
+          "name": "DJI Osmo Action",
+          "count": 0
+        },
+        {
+          "id": 265575,
+          "name": "DJI Osmo Nano",
+          "count": 1
+        },
+        {
+          "id": 228082,
+          "name": "DJI Osmo Mobile",
+          "count": 2
+        },
+        {
+          "id": 228079,
+          "name": "DJI Ronin S",
+          "count": 2
+        },
+        {
+          "id": 228070,
+          "name": "DJI Бусад",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": 150950,
+      "name": "DJI бүтээгдэхүүний дагалдах хэрэгслэлүүд",
+      "image": "/images/products/a78b776674cdf3.webp",
+      "count": 73,
+      "children": [
+        {
+          "id": 228061,
+          "name": "Дронд зориулсан нэмэлт хэрэгсэл",
+          "count": 23
+        },
+        {
+          "id": 228060,
+          "name": "Хамгаалалтын кэйс",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "id": 177160,
+      "name": "Бусад хэрэгсэл",
+      "image": "/images/products/6530e7064f48d2.webp",
+      "count": 10,
+      "children": []
+    },
+    {
+      "id": 136633,
+      "name": "Дроны нэмэлт хэрэгсэл",
+      "image": "/images/products/8d559e9e2f8c86.webp",
+      "count": 18,
+      "children": []
+    },
+    {
+      "id": 119775,
+      "name": "ВИДЕО ГЭРЭЛ",
+      "image": "/images/products/73b5af77e5fc9f.webp",
+      "count": 2,
+      "children": []
+    },
+    {
+      "id": 119777,
+      "name": "КАМЕР ДУРАНГИЙН ХЭРЭГЛЭЛ",
+      "image": "/images/products/1bb1b8726e3efa.webp",
+      "count": 9,
+      "children": []
+    },
+    {
+      "id": 119779,
+      "name": "СТУДИЙН ХЭРЭГЛЭЛ",
+      "image": "/images/products/3f6b257a754ec3.webp",
+      "count": 9,
+      "children": []
+    }
+  ],
+  "brands": [
+    {
+      "id": 5054,
+      "name": "DJI",
+      "image": "/images/brands/1285554d0ecd36.webp",
+      "count": 43
+    },
+    {
+      "id": 3705,
+      "name": "GODOX",
+      "image": "/images/brands/b93a4c538126a9.webp",
+      "count": 3
+    },
+    {
+      "id": 3708,
+      "name": "PEAK DESIGN",
+      "image": "/images/brands/5930ddbe881a9f.webp",
+      "count": 0
+    },
+    {
+      "id": 3707,
+      "name": "RAWPOWER",
+      "image": "/images/brands/b784288ecb3bfa.webp",
+      "count": 0
+    },
+    {
+      "id": 3706,
+      "name": "ROLANPRO",
+      "image": "/images/brands/0d7e44ed7983db.webp",
+      "count": 0
+    },
+    {
+      "id": 7146,
+      "name": "ROMOSS",
+      "image": "/images/brands/086f6ef8cef5b6.webp",
+      "count": 0
+    },
+    {
+      "id": 4300,
+      "name": "Samsung",
+      "image": "/images/brands/1f3ebfe43caa3f.webp",
+      "count": 1
+    },
+    {
+      "id": 7147,
+      "name": "STARLINK",
+      "image": "/images/brands/30e8f4db51262c.webp",
+      "count": 1
+    },
+    {
+      "id": 4299,
+      "name": "STARTRC",
+      "image": "/images/brands/4161bcee977361.webp",
+      "count": 53
+    },
+    {
+      "id": 3709,
+      "name": "TENBA",
+      "image": "/images/brands/bcb4fe66919ff6.webp",
+      "count": 0
+    },
+    {
+      "id": 4301,
+      "name": "Ulanzi",
+      "image": "/images/brands/35c2adec980f20.webp",
+      "count": 1
+    }
+  ],
+  "videos": [
+    {
+      "id": 970488,
+      "productId": 970488,
+      "name": "DJI RS 4 MINI COMBO",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 1300000,
+      "videoUrl": "https://www.youtube.com/watch?v=bTYaiRpLDqo",
+      "youtubeId": "bTYaiRpLDqo",
+      "thumbnail": "/images/products/013333612ccfa6.webp"
+    },
+    {
+      "id": 883593,
+      "productId": 883593,
+      "name": "DJI Avata 360 хатуу хайрцаг",
+      "categoryName": "DJI бүтээгдэхүүний дагалдах хэрэгслэлүүд",
+      "price": 270000,
+      "videoUrl": "https://www.youtube.com/watch?v=p9-Gp7FzFIU",
+      "youtubeId": "p9-Gp7FzFIU",
+      "thumbnail": "/images/products/fee0a136e54f33.webp"
+    },
+    {
+      "id": 883590,
+      "productId": 883590,
+      "name": "DJI Osmo Pocket 4 олон үйлдэлт соронзон суурь",
+      "categoryName": "DJI бүтээгдэхүүний дагалдах хэрэгслэлүүд",
+      "price": 50000,
+      "videoUrl": "https://www.youtube.com/shorts/O6al18QaMxA",
+      "youtubeId": "O6al18QaMxA",
+      "thumbnail": "/images/products/bf08076258066c.webp"
+    },
+    {
+      "id": 883580,
+      "productId": 883580,
+      "name": "DJI Osmo Pocket 4/3  хүзүүвчний оосор",
+      "categoryName": "DJI бүтээгдэхүүний дагалдах хэрэгслэлүүд",
+      "price": 75000,
+      "videoUrl": "https://www.youtube.com/shorts/PPehYJx87Bg",
+      "youtubeId": "PPehYJx87Bg",
+      "thumbnail": "/images/products/3aba9fdfa551dc.webp"
+    },
+    {
+      "id": 883578,
+      "productId": 883578,
+      "name": "DJI Osmo Pocket 4 зориулсан хамгаалалтын эвхэгддэг гэр",
+      "categoryName": "DJI бүтээгдэхүүний дагалдах хэрэгслэлүүд",
+      "price": 45000,
+      "videoUrl": "https://www.youtube.com/shorts/KcR9uZ0EuCg",
+      "youtubeId": "KcR9uZ0EuCg",
+      "thumbnail": "/images/products/b83bb922e49515.webp"
+    },
+    {
+      "id": 879064,
+      "productId": null,
+      "name": "DJI Osmo Pocket 4 CREATOR COMBO",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=EbebFc9PHcU&t=1s",
+      "youtubeId": "EbebFc9PHcU",
+      "thumbnail": "/images/media/dbab992d3cfa3d.webp"
+    },
+    {
+      "id": 870518,
+      "productId": null,
+      "name": "DJI Osmo Pocket 4 Standart",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=EbebFc9PHcU&t=1s",
+      "youtubeId": "EbebFc9PHcU",
+      "thumbnail": "/images/media/dbab992d3cfa3d.webp"
+    },
+    {
+      "id": 795612,
+      "productId": null,
+      "name": "DJI OSMO MOBILE 8",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=B6uGvi6XJzw",
+      "youtubeId": "B6uGvi6XJzw",
+      "thumbnail": "/images/media/46ab7c350a5fe4.webp"
+    },
+    {
+      "id": 795603,
+      "productId": null,
+      "name": "DJI RS 5 COMBO",
+      "categoryName": "Creator Gear",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=nCFe2RoQxv0",
+      "youtubeId": "nCFe2RoQxv0",
+      "thumbnail": "/images/media/09087a16bbf7cc.webp"
+    },
+    {
+      "id": 731948,
+      "productId": 731948,
+      "name": "DJI FPV Remote Controller 3",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 650000,
+      "videoUrl": "https://www.youtube.com/watch?v=3tMREwYGh7A",
+      "youtubeId": "3tMREwYGh7A",
+      "thumbnail": "/images/products/b9fb5619660e81.webp"
+    },
+    {
+      "id": 731916,
+      "productId": 731916,
+      "name": "DJI Osmo 360",
+      "categoryName": "DJI",
+      "price": 2180000,
+      "videoUrl": "https://www.youtube.com/watch?v=OklNVNKftJ8",
+      "youtubeId": "OklNVNKftJ8",
+      "thumbnail": "/images/products/abefba19e4dbee.webp"
+    },
+    {
+      "id": 731914,
+      "productId": 731914,
+      "name": "DJI Osmo Nano 128GB",
+      "categoryName": "DJI",
+      "price": 1280000,
+      "videoUrl": "https://www.youtube.com/watch?v=yECD9TzmW-A",
+      "youtubeId": "yECD9TzmW-A",
+      "thumbnail": "/images/products/7b19f99306234d.webp"
+    },
+    {
+      "id": 731897,
+      "productId": null,
+      "name": "DJI Mic 3",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=IYQ9rWGMzI4",
+      "youtubeId": "IYQ9rWGMzI4",
+      "thumbnail": "/images/media/96963a38b93629.webp"
+    },
+    {
+      "id": 731883,
+      "productId": 731883,
+      "name": "DJI Mini 5 Pro",
+      "categoryName": "DJI",
+      "price": 4380000,
+      "videoUrl": "https://www.youtube.com/watch?v=jRzpagPx6uY",
+      "youtubeId": "jRzpagPx6uY",
+      "thumbnail": "/images/products/849c9ce0bde678.webp"
+    },
+    {
+      "id": 669534,
+      "productId": 669534,
+      "name": "DJI Mavic 4 Pro",
+      "categoryName": "DJI",
+      "price": 9580000,
+      "videoUrl": "https://www.youtube.com/watch?v=BNEmDcQr6hk",
+      "youtubeId": "BNEmDcQr6hk",
+      "thumbnail": "/images/products/beb0f61b710527.webp"
+    },
+    {
+      "id": 624274,
+      "productId": null,
+      "name": "DJI RS 4 Pro Combo",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=ycoL40Yxw9g&t=2s",
+      "youtubeId": "ycoL40Yxw9g",
+      "thumbnail": "/images/media/f7d5b65e59d3f5.webp"
+    },
+    {
+      "id": 624271,
+      "productId": null,
+      "name": "DJI RS 4 Pro",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=ycoL40Yxw9g&t=1s",
+      "youtubeId": "ycoL40Yxw9g",
+      "thumbnail": "/images/media/a2a2945431d8a2.webp"
+    },
+    {
+      "id": 624269,
+      "productId": null,
+      "name": "DJI RS 4 Combo",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=ycoL40Yxw9g&t=1s",
+      "youtubeId": "ycoL40Yxw9g",
+      "thumbnail": "/images/media/70c8b85801f2a2.webp"
+    },
+    {
+      "id": 624267,
+      "productId": null,
+      "name": "DJI RS 4",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=ycoL40Yxw9g&t=1s",
+      "youtubeId": "ycoL40Yxw9g",
+      "thumbnail": "/images/media/2fbb06525290cb.webp"
+    },
+    {
+      "id": 624264,
+      "productId": null,
+      "name": "DJI Neo Drone Fly More Combo",
+      "categoryName": "DJI Брэндийн бүтээгдэхүүн",
+      "price": 0,
+      "videoUrl": "https://www.youtube.com/watch?v=7xHQIDYTHiw&t=5s",
+      "youtubeId": "7xHQIDYTHiw",
+      "thumbnail": "/images/media/9b00ea1f7896b1.webp"
+    }
+  ],
+  "articles": [],
+  "products": [
+    {
+      "id": 883605,
+      "slug": "883605",
+      "sku": "20260512016",
+      "name": "DJI Osmo Pocket 4 ус нэвтэрдэггүй гэр (тунгалаг)",
+      "description": "",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/a78b776674cdf3.webp",
+      "images": [
+        "/images/products/a78b776674cdf3.webp",
+        "/images/products/555b6e68684387.webp",
+        "/images/products/e06fe44d8112ba.webp",
+        "/images/products/9f1237513d8cf5.webp",
+        "/images/products/b02b8bf9a47ac6.webp",
+        "/images/products/62b5fcbabe578e.webp",
+        "/images/products/628465dd5605c6.webp",
+        "/images/products/873a343d33d085.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:22:46.906Z"
+    },
+    {
+      "id": 883599,
+      "slug": "883599",
+      "sku": "20260512013",
+      "name": "DJI Osmo Pocket 4-д зориулсан  LED видео гэрэл",
+      "description": "",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera",
+        "studio"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "filmmaking",
+        "studio",
+        "podcast"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/9154126128a054.webp",
+      "images": [
+        "/images/products/9154126128a054.webp",
+        "/images/products/c7862dc4d3208f.webp",
+        "/images/products/9552aa14b97aaf.webp",
+        "/images/products/1070e7212936f1.webp",
+        "/images/products/377c8720834474.webp",
+        "/images/products/2b9876335afc06.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:15:28.303Z"
+    },
+    {
+      "id": 799803,
+      "slug": "799803",
+      "sku": "20260213001",
+      "name": "DJI Mini 5 Pro Hard case",
+      "description": "",
+      "price": 230000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        150950,
+        228116,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/af403945d4fd4c.webp",
+      "images": [
+        "/images/products/af403945d4fd4c.webp",
+        "/images/products/c6f42630b8df7c.webp",
+        "/images/products/457cec1cab34f3.webp",
+        "/images/products/c6261174bf7bfa.webp",
+        "/images/products/c5d0df4b1bc108.webp",
+        "/images/products/48c2f0bedb7cbe.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-02-13T06:55:14.602Z"
+    },
+    {
+      "id": 705950,
+      "slug": "705950",
+      "sku": "20250901001",
+      "name": "DJI Osmo Action 5 Pro усны хамгаалалттай кэйс",
+      "description": "",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "action"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/1d00b9a3ccfcb3.webp",
+      "images": [
+        "/images/products/1d00b9a3ccfcb3.webp",
+        "/images/products/4a4e2ac17bd341.webp",
+        "/images/products/0a480d853ce092.webp",
+        "/images/products/0de6dc1ea3452d.webp",
+        "/images/products/7ed415f50dfe97.webp",
+        "/images/products/0302fcbe1519df.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T02:56:49.806Z"
+    },
+    {
+      "id": 628275,
+      "slug": "628275",
+      "sku": "20250322001",
+      "name": "DJI Mini 4 Pro дронд зориулсан хатуулгатай кэйс",
+      "description": "",
+      "price": 57000,
+      "compareAtPrice": 95000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228061,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/a6a47548aee33d.webp",
+      "images": [
+        "/images/products/a6a47548aee33d.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-03-22T05:21:16.077Z"
+    },
+    {
+      "id": 585812,
+      "slug": "585812",
+      "sku": "20250110006",
+      "name": "DJI Avata 2 их биений зөөлөвч хамгаалалт",
+      "description": "DJI Avata 2 сэнсний их бие хамгаалахад зориулсан хамгаалалт",
+      "price": 80000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        228061,
+        150950
+      ],
+      "primaryCategoryId": 228061,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/6e9136bce62612.webp",
+      "images": [
+        "/images/products/6e9136bce62612.webp",
+        "/images/products/5fdcd3eba4b9ac.webp",
+        "/images/products/24af9aa8de5c24.webp",
+        "/images/products/d0992135c95baf.webp",
+        "/images/products/27e3b8b4f14fb0.webp",
+        "/images/products/3f91f3d0983bf5.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-01-10T03:02:58.944Z"
+    },
+    {
+      "id": 585800,
+      "slug": "585800",
+      "sku": "20250110004",
+      "name": "DJI Neo Fly More Combo  дроны зориулалтын кэйс",
+      "description": "",
+      "price": 80000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        228060,
+        150950
+      ],
+      "primaryCategoryId": 228060,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/fb1ceac9e195c8.webp",
+      "images": [
+        "/images/products/fb1ceac9e195c8.webp",
+        "/images/products/55d3d9001ca976.webp",
+        "/images/products/30e011b7b7990c.webp",
+        "/images/products/bbc44b8f37c2b3.webp",
+        "/images/products/53a85a07fa0196.webp",
+        "/images/products/bc6981a5b88795.webp",
+        "/images/products/d0ae1ea9538cb9.webp",
+        "/images/products/ee21f079ebf8e4.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-01-10T02:46:24.878Z"
+    },
+    {
+      "id": 585781,
+      "slug": "585781",
+      "sku": "20250110002",
+      "name": "DJI Osmo Action 5 Pro дэлгэц болон камерын шилэн наалт",
+      "description": "DJI Action 5 Pro төхөөрөмжийн дэлгэц болон камерын хамгаалалтын шилэн наалт",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/d110c405d0571a.webp",
+      "images": [
+        "/images/products/d110c405d0571a.webp",
+        "/images/products/a018d20fe36f04.webp",
+        "/images/products/c4daa1e7a94555.webp",
+        "/images/products/074064ce47a9bd.webp",
+        "/images/products/03c62013dda72d.webp",
+        "/images/products/8e98e487e92d2a.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-01-10T02:13:11.157Z"
+    },
+    {
+      "id": 427022,
+      "slug": "427022",
+      "sku": "20240201001",
+      "name": "OSMO MOBILE 6-д зориулсан хагас хатуу хайрцаг",
+      "description": "",
+      "price": 50000,
+      "compareAtPrice": 70000,
+      "discountPercent": 29,
+      "inStock": true,
+      "stock": 50,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/339df732db665b.webp",
+      "images": [
+        "/images/products/339df732db665b.webp",
+        "/images/products/2279cd7de51dcd.webp",
+        "/images/products/5949830ea2399a.webp",
+        "/images/products/b67b071807995c.webp",
+        "/images/products/eefec018840b84.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-02-01T08:21:51.770Z"
+    },
+    {
+      "id": 379091,
+      "slug": "379091",
+      "sku": "20230930010",
+      "name": "DJI дрон болон гар утас, зөөврийн компьютер зэргийг цэнэглэх зориулалтай GaN технологийн 65W чадалтай цэнэглэгч",
+      "description": "DJI дрон болон гар утас, зөөврийн компьютер зэргийг цэнэглэх зориулалтай GaN технологийн 65W чадалтай цэнэглэгч",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 20,
+      "categoryIds": [
+        228061,
+        150950
+      ],
+      "primaryCategoryId": 228061,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/b31972962c73c3.webp",
+      "images": [
+        "/images/products/b31972962c73c3.webp",
+        "/images/products/980ff14922e63d.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-09-30T01:47:27.605Z"
+    },
+    {
+      "id": 379083,
+      "slug": "379083",
+      "sku": "200230930002",
+      "name": "DJI Mini 3 Pro дронд зориулсан нэмэлт сэнс болон их бие хамгаалах хэрэгсэл",
+      "description": "",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        136633
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/8d559e9e2f8c86.webp",
+      "images": [
+        "/images/products/8d559e9e2f8c86.webp",
+        "/images/products/702021004c24d7.webp",
+        "/images/products/21ca950d99f57a.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-09-30T01:39:07.406Z"
+    },
+    {
+      "id": 367852,
+      "slug": "367852",
+      "sku": "20230824008",
+      "name": "DJI RC удирдлагын резинен кэйс",
+      "description": "DJI RC Удирдлаганд зориулсан зөөлөн резинэн гэр",
+      "price": 50000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        136633,
+        150950,
+        228061
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/0378a5c0019dfa.webp",
+      "images": [
+        "/images/products/0378a5c0019dfa.webp",
+        "/images/products/3c085eb71e5952.webp",
+        "/images/products/8d507ca6ffc937.webp",
+        "/images/products/2c18fd77afc6a4.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-08-24T01:13:14.674Z"
+    },
+    {
+      "id": 367851,
+      "slug": "367851",
+      "sku": "20230824007",
+      "name": "DJI удирдлагны шилэн наалт",
+      "description": "DJI RC Удирлаганы шилэн наалт",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        136633,
+        150950
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/10f195c9dbaa61.webp",
+      "images": [
+        "/images/products/10f195c9dbaa61.webp",
+        "/images/products/1c26c4144f4661.webp",
+        "/images/products/d46f737dd7e29e.webp",
+        "/images/products/67352e5efb37f7.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-08-24T01:13:14.674Z"
+    },
+    {
+      "id": 367846,
+      "slug": "367846",
+      "sku": "20230824002",
+      "name": "DJI Mavic 3 Pro-дронд зориулсан хатуу кэйс",
+      "description": "DJI Mavic 3 Pro дронд зориулсан ус, тоос, доргионы хамгаалалттай хатуу кэйс",
+      "price": 170000,
+      "compareAtPrice": 280000,
+      "discountPercent": 39,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        136633,
+        150950,
+        228116
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking",
+        "action"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/7c5612f8b0964b.webp",
+      "images": [
+        "/images/products/7c5612f8b0964b.webp",
+        "/images/products/76b5fc2d082b7a.webp",
+        "/images/products/70c3dfc44ac0a2.webp",
+        "/images/products/2add498add3cb2.webp",
+        "/images/products/9ee6615ccf9713.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-08-24T01:13:14.674Z"
+    },
+    {
+      "id": 328542,
+      "slug": "328542",
+      "sku": "QR-P70",
+      "name": "QR-P70",
+      "description": "",
+      "price": 250000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        119779,
+        119773
+      ],
+      "primaryCategoryId": 119779,
+      "brandId": 3705,
+      "brandName": "GODOX",
+      "worlds": [
+        "studio"
+      ],
+      "purposes": [
+        "filmmaking",
+        "studio"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/3f6b257a754ec3.webp",
+      "images": [
+        "/images/products/3f6b257a754ec3.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-03-29T08:01:10.774Z"
+    },
+    {
+      "id": 980444,
+      "slug": "980444",
+      "sku": "20261012001",
+      "name": "DJI MIC MINI 2 FOR CAMERA",
+      "description": "",
+      "price": 390000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        228062,
+        228081,
+        177160,
+        119779
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking",
+        "studio"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "filmmaking",
+        "studio",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6530e7064f48d2.webp",
+      "images": [
+        "/images/products/6530e7064f48d2.webp",
+        "/images/products/3c57c271d66d44.webp",
+        "/images/products/077bdb509c2c28.webp",
+        "/images/products/3c1f450530a193.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-10-12T04:15:43.159Z"
+    },
+    {
+      "id": 980443,
+      "slug": "980443",
+      "sku": "20261012001",
+      "name": "DJI MIC MINI 2 FOR MOBILE PHOHE",
+      "description": "",
+      "price": 280000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        228062,
+        228081,
+        177160,
+        119779
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking",
+        "studio"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "filmmaking",
+        "studio",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6530e7064f48d2.webp",
+      "images": [
+        "/images/products/6530e7064f48d2.webp",
+        "/images/products/3c57c271d66d44.webp",
+        "/images/products/077bdb509c2c28.webp",
+        "/images/products/3c1f450530a193.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-10-12T04:15:36.247Z"
+    },
+    {
+      "id": 970513,
+      "slug": "970513",
+      "sku": "ZM-970513",
+      "name": "DJI Osmo 360II Adventure Combo",
+      "description": "",
+      "price": 2700000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        228062,
+        265576,
+        228070,
+        177160
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/35dae0a2b4523b.webp",
+      "images": [
+        "/images/products/35dae0a2b4523b.webp",
+        "/images/products/4331c53b28e0e6.webp",
+        "/images/products/fd618adcd1b92d.webp",
+        "/images/products/35a23f1d2fb102.webp",
+        "/images/products/a00199ff1eaff9.webp",
+        "/images/products/e57da2a72c93ac.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-10-01T04:30:01.869Z"
+    },
+    {
+      "id": 970495,
+      "slug": "970495",
+      "sku": "20261001001",
+      "name": "DJI RS 4 PRO COMBO",
+      "description": "",
+      "price": 3500000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        228062,
+        228070,
+        136633,
+        119779
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone",
+        "filmmaking",
+        "studio"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking",
+        "studio"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/8e8f7f9ff60cba.webp",
+      "images": [
+        "/images/products/8e8f7f9ff60cba.webp",
+        "/images/products/4834d4fbfb4c27.webp",
+        "/images/products/bfa5cd80e6ba05.webp",
+        "/images/products/1b2b7eaca0fb0e.webp",
+        "/images/products/00a80eadbbfa8c.webp",
+        "/images/products/cfafcd88c54e55.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-10-01T03:54:54.186Z"
+    },
+    {
+      "id": 970488,
+      "slug": "970488",
+      "sku": "2026101001",
+      "name": "DJI RS 4 MINI COMBO",
+      "description": "",
+      "price": 1300000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        228062,
+        228070,
+        228079,
+        119779,
+        177160
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking",
+        "studio"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking",
+        "studio"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/013333612ccfa6.webp",
+      "images": [
+        "/images/products/013333612ccfa6.webp",
+        "/images/products/ab69a207690893.webp",
+        "/images/products/4c370c63859eae.webp",
+        "/images/products/1807c489f10de8.webp",
+        "/images/products/4ec4a981f42d45.webp",
+        "/images/products/7a45b8dfc3c31a.webp",
+        "/images/products/1e2a02a70af912.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=bTYaiRpLDqo",
+      "createdAt": "2026-10-01T03:39:14.701Z"
+    },
+    {
+      "id": 923684,
+      "slug": "923684",
+      "sku": "20260805002",
+      "name": "DJI Mic Mini 2 Time Series Magnetic Front Cover",
+      "description": "DJI has collaborated with internationally renowned illustrator Victo Ngai to create the DJI Mic Mini 2 Time Series Magnetic Front Cover. The four illustrations—Dawn, Surge, Blaze, and Glimmer—delicately capture different stages of life, inspiring unique creativity at every step of your audio journey.\n\nTips:\nOnly compatible with the DJI Mic Mini 2 Transmitter.\n\nIn the Box:\n\nDJI Mic Mini 2 Time Series Magnetic Front Cover (Dawn) × 1\nDJI Mic Mini 2 Time Series Magnetic Front Cover (Surge) × 1\nDJI Mic Mini 2 Time Series Magnetic Front Cover (Blaze) × 1\nDJI Mic Mini 2 Time Series Magnetic Front Cover (Glimmer) × 1\nDJI Mic Mini 2 Time Series Magnetic Front Cover Storage Case × 1",
+      "price": 158000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        228062,
+        228070,
+        150950,
+        228086,
+        177160
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "filmmaking",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/a97a2475eb2e2d.webp",
+      "images": [
+        "/images/products/a97a2475eb2e2d.webp",
+        "/images/products/2155d2689ec055.webp",
+        "/images/products/fc563a6cadcd55.webp",
+        "/images/products/69903abe3df060.webp",
+        "/images/products/fb73bd7f0e17ae.webp",
+        "/images/products/ed056270ca10ae.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-08-05T02:58:21.196Z"
+    },
+    {
+      "id": 923683,
+      "slug": "923683",
+      "sku": "20260805001",
+      "name": "DJI Mic Mini 2 Multi-Color Magnetic Front Cover",
+      "description": "Whether you're capturing city adventures or enjoying outdoor sports, eight vibrant multi-color magnetic front covers turn ordinary moments into extraordinary creative experiences.\n\nTips:\nOnly compatible with the DJI Mic Mini 2 Transmitter.\n\nIn the Box:\n\nDJI Mic Mini 2 Magnetic Front Cover (Iris Purple) × 1\nDJI Mic Mini 2 Magnetic Front Cover (Starry Blue) × 1\nDJI Mic Mini 2 Magnetic Front Cover (Azure Blue) × 1\nDJI Mic Mini 2 Magnetic Front Cover (Misty Teal) × 1\nDJI Mic Mini 2 Magnetic Front Cover (Pine Green) × 1\nDJI Mic Mini 2 Magnetic Front Cover (Golden Yellow) × 1\nDJI Mic Mini 2 Magnetic Front Cover (Sunrise Orange) × 1\nDJI Mic Mini 2 Magnetic Front Cover (Blush Red) × 1\nDJI Mic Mini 2 Magnetic Front Cover Storage Case × 1\nSpecifications:\n\nWeight (each): Approx. 0.9 g\nCompatibility:\n\nDJI Mic Mini 2",
+      "price": 88000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        228062,
+        150950,
+        228086,
+        177160
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "filmmaking",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/7858c7f58a094b.webp",
+      "images": [
+        "/images/products/7858c7f58a094b.webp",
+        "/images/products/b6efecdd9d963b.webp",
+        "/images/products/e0d3c0cfa8ee29.webp",
+        "/images/products/f98c3a08671a26.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-08-05T02:56:57.743Z"
+    },
+    {
+      "id": 916225,
+      "slug": "916225",
+      "sku": "20260724002",
+      "name": "100W smoke machine",
+      "description": "Утааны нягтралыг хянах гурван тохируулгатай түвшин (40W, 70W, 100W)\nБайнга дүүргэхгүйгээр удаан хугацаагаар ашиглах боломжтой 85 мл тосны сав\nЗөөврийн бөгөөд ашиглахад хялбар, дотор болон гадна ашиглахад тохиромжтой\nКино үйлдвэрлэл, фестивалийн зураг авалт, шууд арга хэмжээ, хөрөг зураг авалт, гадаа гэрэл зураг гэх мэт олон салбарт өргөн хэрэглэгддэг",
+      "price": 742000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        119779,
+        177160
+      ],
+      "primaryCategoryId": 119779,
+      "brandId": null,
+      "brandName": "Zoom Store",
+      "worlds": [
+        "studio"
+      ],
+      "purposes": [
+        "studio",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/9ad63f661732e6.webp",
+      "images": [
+        "/images/products/9ad63f661732e6.webp",
+        "/images/products/7408bad0ed0dad.webp",
+        "/images/products/52f5fa901c4074.webp",
+        "/images/products/c26b05062787b1.webp",
+        "/images/products/f7d7762711b7ba.webp",
+        "/images/products/7b2a4ca75d5e5e.webp",
+        "/images/products/9e3bd68043b0d6.webp",
+        "/images/products/98c63143a6e035.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-07-24T06:53:40.938Z"
+    },
+    {
+      "id": 890369,
+      "slug": "890369",
+      "sku": "20260526001",
+      "name": "Sandisk 256Gb SD CARD",
+      "description": "",
+      "price": 270000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 20,
+      "categoryIds": [
+        119777,
+        136633,
+        150950
+      ],
+      "primaryCategoryId": 119777,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "drone",
+        "camera"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1bb1b8726e3efa.webp",
+      "images": [
+        "/images/products/1bb1b8726e3efa.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-26T01:52:49.151Z"
+    },
+    {
+      "id": 883608,
+      "slug": "883608",
+      "sku": "20260512017",
+      "name": "DJI Osmo 360  ус нэвтэрдэггүй гэр",
+      "description": "",
+      "price": 95000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/417542e0e9de91.webp",
+      "images": [
+        "/images/products/417542e0e9de91.webp",
+        "/images/products/010070311e6b39.webp",
+        "/images/products/8cca4cd3bf27c5.webp",
+        "/images/products/a93249a327c63f.webp",
+        "/images/products/7a2c6d5a99c9c8.webp",
+        "/images/products/8d1480600fd1c8.webp",
+        "/images/products/5b6ff5c214d887.webp",
+        "/images/products/2679dda5264790.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:24:56.452Z"
+    },
+    {
+      "id": 883603,
+      "slug": "883603",
+      "sku": "20260512015",
+      "name": "DJI Osmo Pocket 4  Ус, доргоины хамгаалалттай  хайрцаг",
+      "description": "",
+      "price": 95000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228060,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/7d494dfc9b1e61.webp",
+      "images": [
+        "/images/products/7d494dfc9b1e61.webp",
+        "/images/products/2fd18fc2f881a0.webp",
+        "/images/products/835a3488de8df2.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:19:48.786Z"
+    },
+    {
+      "id": 883600,
+      "slug": "883600",
+      "sku": "20260512014",
+      "name": "DJI Osmo Pocket 4 зориулсан хатуулагтай цүнх",
+      "description": "",
+      "price": 70000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 20,
+      "categoryIds": [
+        150950,
+        228086,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/cad69370625666.webp",
+      "images": [
+        "/images/products/cad69370625666.webp",
+        "/images/products/06c0fd842c521a.webp",
+        "/images/products/5b7b4c3301b5d8.webp",
+        "/images/products/3cd984ae481ab7.webp",
+        "/images/products/547549e87d91b9.webp",
+        "/images/products/aac2790c20c0ce.webp",
+        "/images/products/5f9f7b8aece982.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:17:48.349Z"
+    },
+    {
+      "id": 883597,
+      "slug": "883597",
+      "sku": "20260512012",
+      "name": "DJI Osmo Action 6 зориулсан  LED гэрэл  (хос өнгийн температуртай)",
+      "description": "",
+      "price": 55000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera",
+        "studio"
+      ],
+      "purposes": [
+        "vlogging",
+        "action",
+        "studio",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/588568fb9a0f35.webp",
+      "images": [
+        "/images/products/588568fb9a0f35.webp",
+        "/images/products/d0b0371452bcd7.webp",
+        "/images/products/a8e41889086860.webp",
+        "/images/products/e809b69a525f72.webp",
+        "/images/products/e1d98c0d683060.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:12:46.513Z"
+    },
+    {
+      "id": 883596,
+      "slug": "883596",
+      "sku": "202660512011",
+      "name": "DJI Osmo Action 6  хамгаалалтын хүрээтэй камерын зориулалт бүхий гар",
+      "description": "",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/7e959b8625948b.webp",
+      "images": [
+        "/images/products/7e959b8625948b.webp",
+        "/images/products/d68ced627c0c51.webp",
+        "/images/products/77a91e8c997193.webp",
+        "/images/products/d770867b4f5dfe.webp",
+        "/images/products/297eb80a16449d.webp",
+        "/images/products/52882fbb9464c1.webp",
+        "/images/products/77a62d4300e1ef.webp",
+        "/images/products/7cac4ed4a73c0c.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:09:42.874Z"
+    },
+    {
+      "id": 883595,
+      "slug": "883595",
+      "sku": "20260512010",
+      "name": "DJI Osmo Action 5 Pro  камерын зориулалттай бариул",
+      "description": "",
+      "price": 90000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/3d80d7f1e4cfb9.webp",
+      "images": [
+        "/images/products/3d80d7f1e4cfb9.webp",
+        "/images/products/ec7d4b8dbe33b2.webp",
+        "/images/products/4afd43a28d0416.webp",
+        "/images/products/8d214a0a6707a7.webp",
+        "/images/products/b021d680a38995.webp",
+        "/images/products/bc87a9186a068e.webp",
+        "/images/products/18b02f8b94111f.webp",
+        "/images/products/04ccc18bf27f8d.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T02:06:28.549Z"
+    },
+    {
+      "id": 883593,
+      "slug": "883593",
+      "sku": "20260512009",
+      "name": "DJI Avata 360 хатуу хайрцаг",
+      "description": "",
+      "price": 270000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228061,
+        228116,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/fee0a136e54f33.webp",
+      "images": [
+        "/images/products/fee0a136e54f33.webp",
+        "/images/products/d8ab18b7ad5bc0.webp",
+        "/images/products/a24744a235a6b3.webp",
+        "/images/products/cd55126a742dc6.webp",
+        "/images/products/70a8293bd8314c.webp",
+        "/images/products/c78fe9129cdf0e.webp",
+        "/images/products/dea141190aa765.webp",
+        "/images/products/5f590b3fd5de9d.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=p9-Gp7FzFIU",
+      "createdAt": "2026-05-12T02:02:49.455Z"
+    },
+    {
+      "id": 883590,
+      "slug": "883590",
+      "sku": "20260512008",
+      "name": "DJI Osmo Pocket 4 олон үйлдэлт соронзон суурь",
+      "description": "",
+      "price": 50000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/bf08076258066c.webp",
+      "images": [
+        "/images/products/bf08076258066c.webp",
+        "/images/products/d9ce218dc9a6fc.webp",
+        "/images/products/1891c2ade3309b.webp",
+        "/images/products/8a96bf22543763.webp",
+        "/images/products/82791f6aca6aab.webp",
+        "/images/products/111a1fe0c14423.webp",
+        "/images/products/47e55bdf6b8881.webp",
+        "/images/products/a4c5aa1bb8b04d.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/shorts/O6al18QaMxA",
+      "createdAt": "2026-05-12T01:59:37.048Z"
+    },
+    {
+      "id": 883580,
+      "slug": "883580",
+      "sku": "20260512007",
+      "name": "DJI Osmo Pocket 4/3  хүзүүвчний оосор",
+      "description": "",
+      "price": 75000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/3aba9fdfa551dc.webp",
+      "images": [
+        "/images/products/3aba9fdfa551dc.webp",
+        "/images/products/563d753b117f7e.webp",
+        "/images/products/50b81540feba1d.webp",
+        "/images/products/9fb97697f9edc4.webp",
+        "/images/products/f37c0da2db2a2f.webp",
+        "/images/products/f33aa2928b8ad2.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/shorts/PPehYJx87Bg",
+      "createdAt": "2026-05-12T01:55:53.477Z"
+    },
+    {
+      "id": 883578,
+      "slug": "883578",
+      "sku": "20260512006",
+      "name": "DJI Osmo Pocket 4 зориулсан хамгаалалтын эвхэгддэг гэр",
+      "description": "",
+      "price": 45000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b83bb922e49515.webp",
+      "images": [
+        "/images/products/b83bb922e49515.webp",
+        "/images/products/4e4fe3d7c0e74f.webp",
+        "/images/products/fe02b18a8f1957.webp",
+        "/images/products/a6d95d1771ad5a.webp",
+        "/images/products/30d28d4238705e.webp",
+        "/images/products/c9f67d444a0dcd.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/shorts/KcR9uZ0EuCg",
+      "createdAt": "2026-05-12T01:52:46.677Z"
+    },
+    {
+      "id": 883561,
+      "slug": "883561",
+      "sku": "20260512004",
+      "name": "DJI Avata 360 Fly-д зориулсан хагас хатуу цүнх",
+      "description": "",
+      "price": 95000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        150950,
+        228061,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e4fb443d7d1cfc.webp",
+      "images": [
+        "/images/products/e4fb443d7d1cfc.webp",
+        "/images/products/0634a764b0e08f.webp",
+        "/images/products/b75b2cdca76741.webp",
+        "/images/products/ff2a3cfc682ba4.webp",
+        "/images/products/2ad50917efdc6e.webp",
+        "/images/products/f14480b844ffe7.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T01:44:52.455Z"
+    },
+    {
+      "id": 883557,
+      "slug": "883557",
+      "sku": "20260512003",
+      "name": "DJI Avata 360  линз, мэдрэгч зурагдахаас хамгаалах хамгаалалт",
+      "description": "",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228061,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6b33f48f5211db.webp",
+      "images": [
+        "/images/products/6b33f48f5211db.webp",
+        "/images/products/a4f25f276e25f5.webp",
+        "/images/products/d0e60d9338bd41.webp",
+        "/images/products/05b31de6dd3213.webp",
+        "/images/products/cc75c9c7852220.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T01:39:18.088Z"
+    },
+    {
+      "id": 883553,
+      "slug": "883553",
+      "sku": "20260512002",
+      "name": "DJI Avata 360-д зориулсан хатуу бүрхүүлтэй үүргэвч",
+      "description": "",
+      "price": 115000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        150950,
+        228061,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/19b408b4012e4a.webp",
+      "images": [
+        "/images/products/19b408b4012e4a.webp",
+        "/images/products/dc6c1b91fe07ed.webp",
+        "/images/products/8c8829b8588cc2.webp",
+        "/images/products/cf4ce0b09ef1c4.webp",
+        "/images/products/30a03e08044cc7.webp",
+        "/images/products/516876ccc530b6.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T01:36:15.330Z"
+    },
+    {
+      "id": 883550,
+      "slug": "883550",
+      "sku": "20260512001",
+      "name": "DJI Neo 2  сэнсний хамгаалалт (хөнгөн живэхээс хамгаалсан хөвөгч)",
+      "description": "",
+      "price": 70000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228061,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1402b54bfa7f35.webp",
+      "images": [
+        "/images/products/1402b54bfa7f35.webp",
+        "/images/products/25f861addafbd5.webp",
+        "/images/products/16b78cd054db3f.webp",
+        "/images/products/7e2fc4e9d167e4.webp",
+        "/images/products/adeebf005d5e9d.webp",
+        "/images/products/7838bd531cc90d.webp",
+        "/images/products/94d1a8ee7a2d33.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-05-12T01:32:43.111Z"
+    },
+    {
+      "id": 799812,
+      "slug": "799812",
+      "sku": "20260213004",
+      "name": "DJI NEO 2 дроны хагас хатуу саарал кэйс",
+      "description": "",
+      "price": 95000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        150950,
+        228061,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1ef66bf6fb28db.webp",
+      "images": [
+        "/images/products/1ef66bf6fb28db.webp",
+        "/images/products/56370d341e5086.webp",
+        "/images/products/0a1f08bd92b726.webp",
+        "/images/products/3601e6cd4ed255.webp",
+        "/images/products/423bce89411f2f.webp",
+        "/images/products/466e615f978d8b.webp",
+        "/images/products/47e42b4d6449a0.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-02-13T07:07:04.331Z"
+    },
+    {
+      "id": 799805,
+      "slug": "799805",
+      "sku": "20260213002",
+      "name": "DJI Mini 5 Pro хагас хатуу кэйё",
+      "description": "",
+      "price": 80000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        150950,
+        228061,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1b737be4a9e342.webp",
+      "images": [
+        "/images/products/1b737be4a9e342.webp",
+        "/images/products/797ee6e3bc29f1.webp",
+        "/images/products/9872951a96f8cd.webp",
+        "/images/products/aa6cfe0bbb6da6.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2026-02-13T07:00:53.849Z"
+    },
+    {
+      "id": 731948,
+      "slug": "731948",
+      "sku": "20251025003",
+      "name": "DJI FPV Remote Controller 3",
+      "description": "",
+      "price": 650000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        228062,
+        228070
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b9fb5619660e81.webp",
+      "images": [
+        "/images/products/b9fb5619660e81.webp",
+        "/images/products/58849bdb95e647.webp",
+        "/images/products/b680d029cbbf26.webp",
+        "/images/products/014cd6c1f5b39a.webp",
+        "/images/products/b733854f19db70.webp",
+        "/images/products/d117b55df61dae.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=3tMREwYGh7A",
+      "createdAt": "2025-10-25T07:15:10.380Z"
+    },
+    {
+      "id": 731916,
+      "slug": "731916",
+      "sku": "20251025002",
+      "name": "DJI Osmo 360",
+      "description": "DJI Osmo 360-ийн хувьд 8К 50fps 360 градусын бичлэг хийх боломжтой. 120 мегапиксел нягтаршилтай зураг дарах хүчин чадал бүхий 1 инчийн камертай. Мөн DJI-ийн микрофонуудтай шууд холбогдоно. 8К/30fps нягтаршлаар тасралтгүй 100 минутын бичлэг хийх боломжтой.",
+      "price": 2180000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        265576,
+        228062
+      ],
+      "primaryCategoryId": 265576,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera",
+        "filmmaking"
+      ],
+      "purposes": [
+        "vlogging",
+        "action",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/abefba19e4dbee.webp",
+      "images": [
+        "/images/products/abefba19e4dbee.webp",
+        "/images/products/6432fc3b0a93e6.webp",
+        "/images/products/16af6fac81324e.webp",
+        "/images/products/f114a333949f9a.webp",
+        "/images/products/6d6c2ef042eb0f.webp",
+        "/images/products/9ed18c120bb3b3.webp",
+        "/images/products/4148640c45bce2.webp",
+        "/images/products/c5ceeba8a7dda0.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=OklNVNKftJ8",
+      "createdAt": "2025-10-25T06:39:49.553Z"
+    },
+    {
+      "id": 705979,
+      "slug": "705979",
+      "sku": "202509010010",
+      "name": "DJI Air Хос сэнс",
+      "description": "",
+      "price": 40000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/3db4e7f1729272.webp",
+      "images": [
+        "/images/products/3db4e7f1729272.webp",
+        "/images/products/3cbf161d2a4688.webp",
+        "/images/products/20948fac8015e7.webp",
+        "/images/products/99ee56dd151c72.webp",
+        "/images/products/798ce2dc9f0e16.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T04:17:02.976Z"
+    },
+    {
+      "id": 705977,
+      "slug": "705977",
+      "sku": "20250901009",
+      "name": "DJI Mavic 4 Pro Хос сэнс",
+      "description": "",
+      "price": 40000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/c06f058ed92f1f.webp",
+      "images": [
+        "/images/products/c06f058ed92f1f.webp",
+        "/images/products/ad6be5967e5c3c.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T04:15:27.116Z"
+    },
+    {
+      "id": 705974,
+      "slug": "705974",
+      "sku": "20250901008",
+      "name": "DJI Osmo 360 чийг, тоос доргионы хамгаалалттай хатуу хайрцаг",
+      "description": "",
+      "price": 90000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        228086,
+        150950
+      ],
+      "primaryCategoryId": 228086,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/dc06249a485bb8.webp",
+      "images": [
+        "/images/products/dc06249a485bb8.webp",
+        "/images/products/e7b722449c95c7.webp",
+        "/images/products/5452c846c61a04.webp",
+        "/images/products/e4f3288b77d833.webp",
+        "/images/products/c2891b78eee73e.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T04:13:12.901Z"
+    },
+    {
+      "id": 705973,
+      "slug": "705973",
+      "sku": "20250901007",
+      "name": "DJI RC Pro 2 Remote Control Silicone Case",
+      "description": "",
+      "price": 50000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        228061,
+        228086,
+        150950
+      ],
+      "primaryCategoryId": 228061,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e8ab6189fd6bef.webp",
+      "images": [
+        "/images/products/e8ab6189fd6bef.webp",
+        "/images/products/4ce3f23129da40.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T04:10:25.850Z"
+    },
+    {
+      "id": 705972,
+      "slug": "705972",
+      "sku": "20250901006",
+      "name": "DJI Osmo 360 хагас хатуу кэйс",
+      "description": "",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/16143f45c3444c.webp",
+      "images": [
+        "/images/products/16143f45c3444c.webp",
+        "/images/products/1d8d60799e16e1.webp",
+        "/images/products/aa40bf9c838773.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T04:08:39.260Z"
+    },
+    {
+      "id": 705971,
+      "slug": "705971",
+      "sku": "20250901005",
+      "name": "DJI Osmo Action 5 Pro / 4 GPS Bluetooth Remote Control",
+      "description": "",
+      "price": 240000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/8f277deb018ee3.webp",
+      "images": [
+        "/images/products/8f277deb018ee3.webp",
+        "/images/products/bddbe422586ca6.webp",
+        "/images/products/a9ac45875bb475.webp",
+        "/images/products/471f8e2be9dc81.webp",
+        "/images/products/febee7222b028a.webp",
+        "/images/products/7c929f6c9ef1ab.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T04:07:00.861Z"
+    },
+    {
+      "id": 705952,
+      "slug": "705952",
+      "sku": "20250901003",
+      "name": "DJI Osmo Action 5 Pro Filter CPL ND8 ND16 ND32",
+      "description": "",
+      "price": 190000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/f79a724360e4a4.webp",
+      "images": [
+        "/images/products/f79a724360e4a4.webp",
+        "/images/products/c20caaec3f194e.webp",
+        "/images/products/dd86870c0a450e.webp",
+        "/images/products/2617fc45088bda.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T03:10:51.885Z"
+    },
+    {
+      "id": 705951,
+      "slug": "705951",
+      "sku": "20250901002",
+      "name": "DJI Osmo Action 5 Pro / 4 / 3 хамгаалалтын жижиг хайрцаг",
+      "description": "",
+      "price": 40000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/f070247a60d800.webp",
+      "images": [
+        "/images/products/f070247a60d800.webp",
+        "/images/products/cafb1edd2779e4.webp",
+        "/images/products/deac9f57613051.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-09-01T03:06:56.547Z"
+    },
+    {
+      "id": 669331,
+      "slug": "669331",
+      "sku": "20250605002",
+      "name": "DJI RS 4 Soft Case",
+      "description": "",
+      "price": 100000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        228070,
+        150950,
+        228086,
+        228062
+      ],
+      "primaryCategoryId": 228070,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/71f10e30570d49.webp",
+      "images": [
+        "/images/products/71f10e30570d49.webp",
+        "/images/products/15bf6993ede70b.webp",
+        "/images/products/04fda140f5bfb7.webp",
+        "/images/products/c07a29306c4f0c.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-06-05T05:44:12.983Z"
+    },
+    {
+      "id": 669326,
+      "slug": "669326",
+      "sku": "20250605001",
+      "name": "DJI MAVIC 4 PRO Шилэн наалт",
+      "description": "",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 20,
+      "categoryIds": [
+        177160,
+        136633,
+        228086,
+        228061,
+        150950
+      ],
+      "primaryCategoryId": 177160,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e9f8b23bc14181.webp",
+      "images": [
+        "/images/products/e9f8b23bc14181.webp",
+        "/images/products/b191c54de4129b.webp",
+        "/images/products/18bff7f439dc33.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-06-05T05:40:20.418Z"
+    },
+    {
+      "id": 668993,
+      "slug": "668993",
+      "sku": "20250604001",
+      "name": "DJI Mavic 4 Pro дроны хатуу хайрцаг",
+      "description": "",
+      "price": 310000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        228116,
+        228060,
+        228061,
+        150950
+      ],
+      "primaryCategoryId": 228116,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1e04152536a92a.webp",
+      "images": [
+        "/images/products/1e04152536a92a.webp",
+        "/images/products/e5ad6cacfdb7d3.webp",
+        "/images/products/03240fbb478eba.webp",
+        "/images/products/46e70eed385472.webp",
+        "/images/products/a2059cd6d958d3.webp",
+        "/images/products/f59e0cc9c98b41.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-06-04T10:07:24.008Z"
+    },
+    {
+      "id": 640845,
+      "slug": "640845",
+      "sku": "20250419003",
+      "name": "DJI RS 4 Mini хагас хатуулгатай",
+      "description": "",
+      "price": 60000,
+      "compareAtPrice": 100000,
+      "discountPercent": 40,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        228086,
+        228060,
+        150950
+      ],
+      "primaryCategoryId": 228086,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/d42dfe7bb589b4.webp",
+      "images": [
+        "/images/products/d42dfe7bb589b4.webp",
+        "/images/products/64810024aa507a.webp",
+        "/images/products/13c482db5ba9b8.webp",
+        "/images/products/daa2c1aaf09860.webp",
+        "/images/products/a929d3a96526dc.webp",
+        "/images/products/a3aae9da00bf5e.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-04-19T01:47:22.596Z"
+    },
+    {
+      "id": 640844,
+      "slug": "640844",
+      "sku": "20250419002",
+      "name": "DJI RS 4 Mini хатуу кэйс",
+      "description": "",
+      "price": 180000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228086,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/669807287810ea.webp",
+      "images": [
+        "/images/products/669807287810ea.webp",
+        "/images/products/6f14d50f2ce740.webp",
+        "/images/products/9a31a168fe7dbe.webp",
+        "/images/products/38fda3d5630000.webp",
+        "/images/products/0f132d0dd23507.webp",
+        "/images/products/ea477261d90f88.webp",
+        "/images/products/9222d729df1e83.webp",
+        "/images/products/c854bbd3a5cd9f.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-04-19T01:41:54.852Z"
+    },
+    {
+      "id": 640843,
+      "slug": "640843",
+      "sku": "20250419001",
+      "name": "OSMO MOBILE 7 PLUS кэйс",
+      "description": "",
+      "price": 54000,
+      "compareAtPrice": 70000,
+      "discountPercent": 23,
+      "inStock": true,
+      "stock": 20,
+      "categoryIds": [
+        228086
+      ],
+      "primaryCategoryId": 228086,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/92eacf9acfdcb0.webp",
+      "images": [
+        "/images/products/92eacf9acfdcb0.webp",
+        "/images/products/a28fa4cfada0e4.webp",
+        "/images/products/ab381e0ee7334f.webp",
+        "/images/products/eb685ef06284cb.webp",
+        "/images/products/1a1a487c0d780c.webp",
+        "/images/products/b29e436f97b353.webp",
+        "/images/products/864da26a1f6df3.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-04-19T01:32:25.527Z"
+    },
+    {
+      "id": 624261,
+      "slug": "624261",
+      "sku": "20250313012",
+      "name": "DJI Goggles 3",
+      "description": "",
+      "price": 2300000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        228062,
+        228070,
+        228084
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/2e31fcb9b912e1.webp",
+      "images": [
+        "/images/products/2e31fcb9b912e1.webp",
+        "/images/products/94d78b4ae08b99.webp",
+        "/images/products/3cf7a2a4a6bfcf.webp",
+        "/images/products/fe667cff7b1ebb.webp",
+        "/images/products/6be105061cf59f.webp",
+        "/images/products/2f692d49f34a92.webp",
+        "/images/products/b99eff426ef238.webp",
+        "/images/products/890ce4cc820c42.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=gxTq9Z-Z8GI",
+      "createdAt": "2025-03-13T02:50:31.465Z"
+    },
+    {
+      "id": 624219,
+      "slug": "624219",
+      "sku": "20250313007",
+      "name": "DJI RS4 Mini Combo",
+      "description": "",
+      "price": 1380000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        228079,
+        228062
+      ],
+      "primaryCategoryId": 228079,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/f11c6cdf09ca78.webp",
+      "images": [
+        "/images/products/f11c6cdf09ca78.webp",
+        "/images/products/5cd711c1104d83.webp",
+        "/images/products/6caa56fb9a13df.webp",
+        "/images/products/192fef54026cc5.webp",
+        "/images/products/9402443c5f73a2.webp",
+        "/images/products/9c5b6b01b7c88f.webp",
+        "/images/products/631b56bc0aa90c.webp",
+        "/images/products/658f630c0e049b.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=hIALeORDliI",
+      "createdAt": "2025-03-13T01:23:37.972Z"
+    },
+    {
+      "id": 624200,
+      "slug": "624200",
+      "sku": "20250313004",
+      "name": "DJI Air 3, Air3 S чарга",
+      "description": "",
+      "price": 35000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        228061,
+        228086,
+        150950
+      ],
+      "primaryCategoryId": 228061,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/77d20b00935d8a.webp",
+      "images": [
+        "/images/products/77d20b00935d8a.webp",
+        "/images/products/00cc8c07a3c4e7.webp",
+        "/images/products/18f0d377096c4f.webp",
+        "/images/products/82282109f5469e.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-03-13T01:00:52.109Z"
+    },
+    {
+      "id": 585810,
+      "slug": "585810",
+      "sku": "20250110005",
+      "name": "DJI AVATA 2 дроны өндөрлөгч чарга",
+      "description": "DJI AVATA 2 өндөрлөгч чарга",
+      "price": 35000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        228061,
+        150950
+      ],
+      "primaryCategoryId": 228061,
+      "brandId": 4300,
+      "brandName": "Samsung",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/395a275ff6cc03.webp",
+      "images": [
+        "/images/products/395a275ff6cc03.webp",
+        "/images/products/066900c5b277d9.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-01-10T02:57:59.144Z"
+    },
+    {
+      "id": 585789,
+      "slug": "585789",
+      "sku": "20250110003",
+      "name": "DJI Osmo Action 5 Pro / 4 / 3 зориулсан кэйс",
+      "description": "DJI Osmo Action 5 Pro / 4 / 3 төхөөрөмжийн зориулалтын хагас хатуу кэйс",
+      "price": 80000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 6,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/5f1502f6691e4a.webp",
+      "images": [
+        "/images/products/5f1502f6691e4a.webp",
+        "/images/products/805af63b86c17e.webp",
+        "/images/products/26afa50e70cb7b.webp",
+        "/images/products/7ed3204a291e37.webp",
+        "/images/products/8e9e2c5b089752.webp",
+        "/images/products/e500f142c4035c.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-01-10T02:21:10.160Z"
+    },
+    {
+      "id": 585779,
+      "slug": "585779",
+      "sku": "20250110001",
+      "name": "DJI Osmo Mobile 6 Утас тогтоогч",
+      "description": "DJI Osmo Mobile 6 төхөөрөмжийн гар утас тогтоох зориулалттай тогтоогч",
+      "price": 130000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228082,
+        228070,
+        228062
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/67500b7785eb43.webp",
+      "images": [
+        "/images/products/67500b7785eb43.webp",
+        "/images/products/af38ecdd540ce6.webp",
+        "/images/products/d61ce3158b1123.webp",
+        "/images/products/72e27d31b78537.webp",
+        "/images/products/a1d77d91801d68.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-01-10T02:05:44.339Z"
+    },
+    {
+      "id": 459535,
+      "slug": "459535",
+      "sku": "20240413004",
+      "name": "Sony 70-200mm кэйс",
+      "description": "",
+      "price": 250000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 3,
+      "categoryIds": [
+        119777
+      ],
+      "primaryCategoryId": 119777,
+      "brandId": null,
+      "brandName": "Zoom Store",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/0f68ddcee1d413.webp",
+      "images": [
+        "/images/products/0f68ddcee1d413.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-04-13T03:19:53.443Z"
+    },
+    {
+      "id": 459534,
+      "slug": "459534",
+      "sku": "20240413003",
+      "name": "Canon 200-800mm кэйс",
+      "description": "",
+      "price": 320000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 4,
+      "categoryIds": [
+        119777
+      ],
+      "primaryCategoryId": 119777,
+      "brandId": null,
+      "brandName": "Zoom Store",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/154e76a332912c.webp",
+      "images": [
+        "/images/products/154e76a332912c.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-04-13T03:18:58.155Z"
+    },
+    {
+      "id": 459533,
+      "slug": "459533",
+      "sku": "20240413002",
+      "name": "Canon 100-400mm II кэйс",
+      "description": "",
+      "price": 250000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        119777
+      ],
+      "primaryCategoryId": 119777,
+      "brandId": null,
+      "brandName": "Zoom Store",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/310b4421ea77aa.webp",
+      "images": [
+        "/images/products/310b4421ea77aa.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-04-13T03:17:25.576Z"
+    },
+    {
+      "id": 459532,
+      "slug": "459532",
+      "sku": "20240413001",
+      "name": "Canon 70-200mm зориулалтын кэйс",
+      "description": "",
+      "price": 250000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        119777
+      ],
+      "primaryCategoryId": 119777,
+      "brandId": null,
+      "brandName": "Zoom Store",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/7039571dc446a4.webp",
+      "images": [
+        "/images/products/7039571dc446a4.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-04-13T03:15:21.207Z"
+    },
+    {
+      "id": 459329,
+      "slug": "459329",
+      "sku": "20240412002",
+      "name": "Mini Tripod",
+      "description": "",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4301,
+      "brandName": "Ulanzi",
+      "worlds": [
+        "studio"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "studio"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/8bf9c952d8ade8.webp",
+      "images": [
+        "/images/products/8bf9c952d8ade8.webp",
+        "/images/products/d2a4110e43ad14.webp",
+        "/images/products/658e8e76fdce9c.webp",
+        "/images/products/4e251ceab87782.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-04-12T04:21:11.828Z"
+    },
+    {
+      "id": 459328,
+      "slug": "459328",
+      "sku": "20240412001",
+      "name": "DJI Mic-II(микрофон)-д зориулсан ус, тоос, доргионы хамгаалалттай хагас хатуу гэр",
+      "description": "DJI Mic-II(микрофон)-д зориулсан ус, тоос, доргионы хамгаалалттай хагас хатуу гэр",
+      "price": 55000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 20,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "vlogging",
+        "filmmaking",
+        "action",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e74ceb27a25233.webp",
+      "images": [
+        "/images/products/e74ceb27a25233.webp",
+        "/images/products/889aace925de49.webp",
+        "/images/products/03916976a8fffb.webp",
+        "/images/products/29ef4b78d80e3e.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-04-12T04:18:55.972Z"
+    },
+    {
+      "id": 450410,
+      "slug": "450410",
+      "sku": "20240319006",
+      "name": "Insta360 Ace Pro-д зориулсан дэлгэц, линз хамгаалах шилэн наалт",
+      "description": "",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        177160,
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 177160,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/de7b52949f1715.webp",
+      "images": [
+        "/images/products/de7b52949f1715.webp",
+        "/images/products/ddd07b076c6a6e.webp",
+        "/images/products/c3ef6c0e8b0594.webp",
+        "/images/products/b7923379cdc8bd.webp",
+        "/images/products/9818b9b9b847ad.webp",
+        "/images/products/850675534f8684.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-03-19T08:23:43.863Z"
+    },
+    {
+      "id": 450408,
+      "slug": "450408",
+      "sku": "20240319005",
+      "name": "Insta360 X3-д зориулсан дэлгэцийн шилэн наалт",
+      "description": "",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 20,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/21878c3d648332.webp",
+      "images": [
+        "/images/products/21878c3d648332.webp",
+        "/images/products/7c4ab2d204d3ec.webp",
+        "/images/products/0104f07f9b17d8.webp",
+        "/images/products/9d01247e70ee71.webp",
+        "/images/products/f1ee8aa4c11d1c.webp",
+        "/images/products/4e2c80688ff7dd.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-03-19T08:22:00.581Z"
+    },
+    {
+      "id": 450407,
+      "slug": "450407",
+      "sku": "20240319004",
+      "name": "DJI Osmo Action 4-д зориулсан дэлгэц болон линз хамгаалах шилэн наалт",
+      "description": "",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/36a0767c2f57d0.webp",
+      "images": [
+        "/images/products/36a0767c2f57d0.webp",
+        "/images/products/9452049d0b05bb.webp",
+        "/images/products/bb2dfa73cb882b.webp",
+        "/images/products/a8a81004dd443b.webp",
+        "/images/products/7440e6d2e6e3db.webp",
+        "/images/products/4a218e5f86c8de.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-03-19T08:19:27.488Z"
+    },
+    {
+      "id": 450406,
+      "slug": "450406",
+      "sku": "20240319003",
+      "name": "DJI Osmo Action 3 / 4 зориулсан усны хамгаалалтын гэр",
+      "description": "",
+      "price": 70000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/27d015af025203.webp",
+      "images": [
+        "/images/products/27d015af025203.webp",
+        "/images/products/4611028b986b30.webp",
+        "/images/products/c67fde97f68901.webp",
+        "/images/products/844f4ad811774b.webp",
+        "/images/products/772108f6ea8b0d.webp",
+        "/images/products/c9eb0a09a1981c.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-03-19T08:16:42.997Z"
+    },
+    {
+      "id": 450404,
+      "slug": "450404",
+      "sku": "20240319002",
+      "name": "Цээжний бэхлэгч",
+      "description": "GoPro болон Action загварын камеруудыг цээжинд тогтооход зориулсан бэхлэгч.",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        228086
+      ],
+      "primaryCategoryId": 228086,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/62ffb8a78580a8.webp",
+      "images": [
+        "/images/products/62ffb8a78580a8.webp",
+        "/images/products/4d0504d5e40f14.webp",
+        "/images/products/2529bce3c4b509.webp",
+        "/images/products/859ce8e1c4515f.webp",
+        "/images/products/b6871d6b555373.webp",
+        "/images/products/8042b4ea00d291.webp",
+        "/images/products/325458f1ee5f6a.webp",
+        "/images/products/9ead5507ae04aa.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-03-19T08:12:51.970Z"
+    },
+    {
+      "id": 435985,
+      "slug": "435985",
+      "sku": "20240226001",
+      "name": "Godox CB01  AD600MB -ийн зориулалтын цүнх",
+      "description": "",
+      "price": 230000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        119773,
+        119779,
+        119775
+      ],
+      "primaryCategoryId": 119773,
+      "brandId": 3705,
+      "brandName": "GODOX",
+      "worlds": [
+        "studio"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking",
+        "studio"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/73b5af77e5fc9f.webp",
+      "images": [
+        "/images/products/73b5af77e5fc9f.webp",
+        "/images/products/6133eba3431d8c.webp",
+        "/images/products/9d4621ac0c3a01.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-02-26T04:52:06.555Z"
+    },
+    {
+      "id": 426144,
+      "slug": "426144",
+      "sku": "20240130007",
+      "name": "DJI Mini 4 Pro нэмэлт чарга",
+      "description": "",
+      "price": 35000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228061
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b5562742f8a5e2.webp",
+      "images": [
+        "/images/products/b5562742f8a5e2.webp",
+        "/images/products/fab6cb0f044321.webp",
+        "/images/products/de5bdd0e5b1c95.webp",
+        "/images/products/66a1a2c4c1dc3b.webp",
+        "/images/products/aa03e9513505c1.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-01-30T02:13:47.001Z"
+    },
+    {
+      "id": 426143,
+      "slug": "426143",
+      "sku": "20240130006",
+      "name": "Camera Tripod Mount Adapter",
+      "description": "",
+      "price": 10000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "studio"
+      ],
+      "purposes": [
+        "vlogging",
+        "action",
+        "studio"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/7b2039143fc2f4.webp",
+      "images": [
+        "/images/products/7b2039143fc2f4.webp",
+        "/images/products/a375f900924071.webp",
+        "/images/products/d5854a6af0b235.webp",
+        "/images/products/315b948177b9b8.webp",
+        "/images/products/64044e91261b0d.webp",
+        "/images/products/6ded4cbfaf54d5.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-01-30T02:08:48.439Z"
+    },
+    {
+      "id": 426141,
+      "slug": "426141",
+      "sku": "20240130004",
+      "name": "DJI OSMO Pocket 3-д зориулсан Нэмэлт хэрэгсэл",
+      "description": "",
+      "price": 50000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        150950,
+        228086
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/1d66787da38a59.webp",
+      "images": [
+        "/images/products/1d66787da38a59.webp",
+        "/images/products/b78bfd4922b805.webp",
+        "/images/products/4de043abf1eaaa.webp",
+        "/images/products/500b49c463d66f.webp",
+        "/images/products/571eff21e57347.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-01-30T02:04:01.687Z"
+    },
+    {
+      "id": 426139,
+      "slug": "426139",
+      "sku": "20240130002",
+      "name": "Insta360 Ace Pro / Action 4/ Action 3-д зориулсан гэр",
+      "description": "",
+      "price": 40000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 5,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/e6fe3896230fcf.webp",
+      "images": [
+        "/images/products/e6fe3896230fcf.webp",
+        "/images/products/8355b0d59aa63a.webp",
+        "/images/products/bd6c0554e22423.webp",
+        "/images/products/aedd1778c11104.webp",
+        "/images/products/50f6b174a4050d.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2024-01-30T01:51:25.305Z"
+    },
+    {
+      "id": 379090,
+      "slug": "379090",
+      "sku": "20230930009",
+      "name": "DJI RC Pro удирдлаганд зориулсан сайн чанарын шилэн наалт.",
+      "description": "DJI RC Pro удирдлаганд зориулсан сайн чанарын шилэн наалт . Удирдлаганы дэлгэцийг хагарах, зурагдах гэх мэт гадны гэмтлээс хамгаална.",
+      "price": 25000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 8,
+      "categoryIds": [
+        136633,
+        228086
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/f86fa3996705d8.webp",
+      "images": [
+        "/images/products/f86fa3996705d8.webp",
+        "/images/products/c73feb7908aea4.webp",
+        "/images/products/f86144b1308b90.webp",
+        "/images/products/c3e72d9bccc21a.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-09-30T01:46:41.689Z"
+    },
+    {
+      "id": 379086,
+      "slug": "379086",
+      "sku": "200230930005",
+      "name": "DJI Air 3 дронд зориулсан сэнс хамгаалах нэмэлт хэрэгсэл",
+      "description": "",
+      "price": 30000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 15,
+      "categoryIds": [
+        136633
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/a52a35a56c1617.webp",
+      "images": [
+        "/images/products/a52a35a56c1617.webp",
+        "/images/products/089ac8c8deec11.webp",
+        "/images/products/52b79fa3446854.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-09-30T01:42:17.908Z"
+    },
+    {
+      "id": 379085,
+      "slug": "379085",
+      "sku": "200230930004",
+      "name": "DJI Air 3 дронд зориулсан ус, тоос, доргионы хамгаалалттай хагас хатуу цүнх",
+      "description": "",
+      "price": 140000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        136633
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/11c0a4df1ef4e6.webp",
+      "images": [
+        "/images/products/11c0a4df1ef4e6.webp",
+        "/images/products/547d25fd2cbce0.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-09-30T01:41:23.480Z"
+    },
+    {
+      "id": 367855,
+      "slug": "367855",
+      "sku": "20230824011",
+      "name": "RCSTQ Silicone Fixed Propeller Fixer Guard for DJI Mavic Mini",
+      "description": "",
+      "price": 20000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        136633
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b74bd0e048b789.webp",
+      "images": [
+        "/images/products/b74bd0e048b789.webp",
+        "/images/products/18fdef1207a611.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-08-24T01:13:14.674Z"
+    },
+    {
+      "id": 367850,
+      "slug": "367850",
+      "sku": "20230824006",
+      "name": "DJI RC Pro удирдлагад зориулсан резинен кэйс",
+      "description": "DJI RC PRO удирдлаганд зориулсан резинэн гэр",
+      "price": 50000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 2,
+      "categoryIds": [
+        136633
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/a31c6139adda8f.webp",
+      "images": [
+        "/images/products/a31c6139adda8f.webp",
+        "/images/products/176dc9c8351a35.webp",
+        "/images/products/d1fab33e0ca25e.webp",
+        "/images/products/79ada5c50b9ee7.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-08-24T01:13:14.674Z"
+    },
+    {
+      "id": 367847,
+      "slug": "367847",
+      "sku": "20230824003",
+      "name": "STARTRC Shoulder Storage Bag for DJI Mini 3 Pro / Air 2S / Mini 2 / Mavic 3 / Air 2 (Black)",
+      "description": "DJI Mini 3 Pro дрон болон бусад төрлийн төхөөрөмж зэргийг хийхэд тохиромжтой, усны хамгаалалттай, мөрөвчлөх болон бүслэж зүүхэд тохиромжтой цүнх",
+      "price": 99000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 1,
+      "categoryIds": [
+        136633
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/c644d69535e7ff.webp",
+      "images": [
+        "/images/products/c644d69535e7ff.webp",
+        "/images/products/86ba183e4d07da.webp",
+        "/images/products/5d860bdf6eedde.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-08-24T01:13:14.674Z"
+    },
+    {
+      "id": 328516,
+      "slug": "328516",
+      "sku": "DP400III",
+      "name": "DP400III",
+      "description": "",
+      "price": 550000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": true,
+      "stock": 10,
+      "categoryIds": [
+        119779,
+        119773
+      ],
+      "primaryCategoryId": 119779,
+      "brandId": 3705,
+      "brandName": "GODOX",
+      "worlds": [
+        "studio"
+      ],
+      "purposes": [
+        "filmmaking",
+        "studio"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/21895bc9ef1b5e.webp",
+      "images": [
+        "/images/products/21895bc9ef1b5e.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-03-29T08:01:10.774Z"
+    },
+    {
+      "id": 628276,
+      "slug": "628276",
+      "sku": "20250322002",
+      "name": "DJI Mini 4 Pro дронд зориулсан хатуу кэйс",
+      "description": "",
+      "price": 138000,
+      "compareAtPrice": 230000,
+      "discountPercent": 40,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228061,
+        228060,
+        228116
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/d220d56536e31c.webp",
+      "images": [
+        "/images/products/d220d56536e31c.webp",
+        "/images/products/089716b4d90aed.webp",
+        "/images/products/b99b50a7fe0f00.webp",
+        "/images/products/59d6e421277efd.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-03-22T05:22:09.155Z"
+    },
+    {
+      "id": 411786,
+      "slug": "411786",
+      "sku": "20231214002",
+      "name": "iPhone оролттой CF Card / TF Card / SD карт уншигч",
+      "description": "",
+      "price": 85000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        136633,
+        119773,
+        119777,
+        119779
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone",
+        "camera",
+        "studio"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "studio"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/492f4dc4438b11.webp",
+      "images": [
+        "/images/products/492f4dc4438b11.webp",
+        "/images/products/22f5628df40eda.webp",
+        "/images/products/914770095f0e33.webp",
+        "/images/products/8f85f15b4a5105.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-14T05:05:51.712Z"
+    },
+    {
+      "id": 411784,
+      "slug": "411784",
+      "sku": "20231214001",
+      "name": "CF карт / Micro SD / SD карт / Type-C  карт уншигч",
+      "description": "",
+      "price": 50000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        136633,
+        119773,
+        119777
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone",
+        "camera"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "vlogging",
+        "filmmaking",
+        "podcast"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/cd846df3ea7f6f.webp",
+      "images": [
+        "/images/products/cd846df3ea7f6f.webp",
+        "/images/products/d0743144be03b0.webp",
+        "/images/products/dc74c64b3909bd.webp",
+        "/images/products/d0aa96cabbb68e.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-14T05:02:27.985Z"
+    },
+    {
+      "id": 407898,
+      "slug": "407898",
+      "sku": "20231204001",
+      "name": "DJI дроны удирдлаганд зориулсан оосор",
+      "description": "",
+      "price": 35000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228061,
+        228086,
+        177160,
+        136633
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/8c237951ce808c.webp",
+      "images": [
+        "/images/products/8c237951ce808c.webp",
+        "/images/products/734d181f031b91.webp",
+        "/images/products/481845956c3dd5.webp",
+        "/images/products/c27ef77f360a31.webp",
+        "/images/products/8d2146c9d1b1b9.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-04T02:18:56.658Z"
+    },
+    {
+      "id": 367853,
+      "slug": "367853",
+      "sku": "20230824009",
+      "name": "DJI Air 3/Air 3s дронд зориулсан хатуу кэйс",
+      "description": "DJI Air 3 дронд зориулсан ус, тоос, доргионы хамгаалалттай хатуу цүнх",
+      "price": 270000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        136633,
+        150950,
+        228116,
+        228060
+      ],
+      "primaryCategoryId": 136633,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": true,
+      "isFeatured": true,
+      "thumbnail": "/images/products/1d51ae001047e1.webp",
+      "images": [
+        "/images/products/1d51ae001047e1.webp",
+        "/images/products/eeb023a95363f7.webp",
+        "/images/products/1958c42263fec9.webp",
+        "/images/products/0d68bbb907f885.webp",
+        "/images/products/7d1945ce3367ad.webp",
+        "/images/products/b7e14b6927378b.webp",
+        "/images/products/b807e796264e98.webp",
+        "/images/products/762a2d8589510d.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-08-24T01:13:14.674Z"
+    },
+    {
+      "id": 731914,
+      "slug": "731914",
+      "sku": "ZM-731914",
+      "name": "DJI Osmo Nano 128GB",
+      "description": "Osmo Nano\n All-New 1/1.3″ Sensor | 4K/60fps & 143° Wide FOV | 10-bit & D-Log M Color Performance | Live View With Remote Control & Swift Content Transfer | OsmoAudio™ Direct Microphone Connection | 10m Waterproof Camera, IPX4-Rated Vision Dock",
+      "price": 1280000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        265575,
+        228062
+      ],
+      "primaryCategoryId": 265575,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "vlogging",
+        "filmmaking",
+        "action",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/7b19f99306234d.webp",
+      "images": [
+        "/images/products/7b19f99306234d.webp",
+        "/images/products/93d40855cd424e.webp",
+        "/images/products/b66f8140efaae9.webp",
+        "/images/products/64e4352bc98c02.webp",
+        "/images/products/cd80f362a8e727.webp",
+        "/images/products/647e733a3a0422.webp",
+        "/images/products/8884b0e1bbfb00.webp",
+        "/images/products/e2c39711598752.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=yECD9TzmW-A",
+      "createdAt": "2025-10-25T06:36:38.874Z"
+    },
+    {
+      "id": 731883,
+      "slug": "731883",
+      "sku": "ZM-731883",
+      "name": "DJI Mini 5 Pro",
+      "description": "The DJI Mini 5 Pro is equipped with a 50MP 1” sensor behind a 24mm f/1.8 lens. For comparison, the Mini 4 Pro had a 1/1.3” sensor. The high-resolution sensor offers a 48mm med-tele mode. DJI says that this sensor captures 14 stops of dynamic range and there’s a 10-bit D-Log M format. 4K 120fps slow-motion video is also available.",
+      "price": 4380000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        228084,
+        228062
+      ],
+      "primaryCategoryId": 228084,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "drone",
+        "camera"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "vlogging",
+        "filmmaking",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/849c9ce0bde678.webp",
+      "images": [
+        "/images/products/849c9ce0bde678.webp",
+        "/images/products/ff5483ad83ae1d.webp",
+        "/images/products/917807a263fec8.webp",
+        "/images/products/14795e9d89d818.webp",
+        "/images/products/7c88555e36f57c.webp",
+        "/images/products/03843e77b0784d.webp"
+      ],
+      "variants": [],
+      "videoUrl": "https://www.youtube.com/watch?v=jRzpagPx6uY",
+      "createdAt": "2025-10-25T06:04:08.984Z"
+    },
+    {
+      "id": 669534,
+      "slug": "669534",
+      "sku": "ZM-669534",
+      "name": "DJI Mavic 4 Pro",
+      "description": "• 3-Axis 360° Infinity Gimbal\n• 6K60 HDR 100MP Hasselblad Wide Lens\n• 4K60 HDR 48MP Medium Tele Lens\n• 4K60 HDR 50MP Tele Lens\n• Up to 70° Upward Shooting\n• 0.1-Lux Night Omnidirectional Avoidance\n• Front-Facing LiDAR Sensor\n• ActiveTrack 360 Subject/Vehicle Tracking\n• O4+ Transmission with 18.6-Mile Range\n• DJI RC 2 & Fly More Combo Included",
+      "price": 9580000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        228084,
+        228062
+      ],
+      "primaryCategoryId": 228084,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "drone",
+        "camera",
+        "filmmaking"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/beb0f61b710527.webp",
+      "images": [
+        "/images/products/beb0f61b710527.webp",
+        "/images/products/7209e43379e64a.webp",
+        "/images/products/0384f1eedd0b60.webp",
+        "/images/products/8745099c9eee07.webp",
+        "/images/products/c4177a6b2cba76.webp",
+        "/images/products/ad16a7658937ff.webp",
+        "/images/products/3dc7dd39536fe2.webp",
+        "/images/products/f7fe0bbc86a2cb.webp"
+      ],
+      "variants": [
+        {
+          "id": "2310549",
+          "name": "Сонголт 1",
+          "optionTitle": "Сонголт",
+          "price": 10850000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "2310548",
+          "name": "Сонголт 2",
+          "optionTitle": "Сонголт",
+          "price": 13850000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "videoUrl": "https://www.youtube.com/watch?v=BNEmDcQr6hk",
+      "createdAt": "2025-06-05T10:11:49.110Z"
+    },
+    {
+      "id": 628280,
+      "slug": "628280",
+      "sku": "20250322007",
+      "name": "DJI Mavic 3/ Mavic 3 pro дронд зориулсан хатуу хайрцаг",
+      "description": "",
+      "price": 280000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228061,
+        228060,
+        228116
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/90b2a850fa700c.webp",
+      "images": [
+        "/images/products/90b2a850fa700c.webp",
+        "/images/products/c616e50cc5c94d.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-03-22T05:30:22.652Z"
+    },
+    {
+      "id": 628279,
+      "slug": "628279",
+      "sku": "20250322006",
+      "name": "DJI Avata 2 дронд зориулсан хатуулгатай кэйс",
+      "description": "",
+      "price": 120000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228061,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/2a91e2b14ce28d.webp",
+      "images": [
+        "/images/products/2a91e2b14ce28d.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-03-22T05:28:46.575Z"
+    },
+    {
+      "id": 628278,
+      "slug": "628278",
+      "sku": "20250322004",
+      "name": "DJI Avata 2 дронд зориулсан хатуу кэйс",
+      "description": "",
+      "price": 270000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228061,
+        228060,
+        228116
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/99bfe454523454.webp",
+      "images": [
+        "/images/products/99bfe454523454.webp",
+        "/images/products/3c3729707c4716.webp",
+        "/images/products/b5c81389ffecff.webp",
+        "/images/products/7645120e3092fb.webp",
+        "/images/products/e82319326a0b06.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-03-22T05:27:20.835Z"
+    },
+    {
+      "id": 628277,
+      "slug": "628277",
+      "sku": "20250322003",
+      "name": "DJI Air 3/Air 3s дронд зориулсан хатуулгатай кэйс",
+      "description": "",
+      "price": 140000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228061,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": null,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/496e5693191c71.webp",
+      "images": [
+        "/images/products/496e5693191c71.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-03-22T05:25:07.735Z"
+    },
+    {
+      "id": 607528,
+      "slug": "607528",
+      "sku": "ZM-607528",
+      "name": "Zoomlink Mini",
+      "description": "Старлинк Мини төхөөрөмж\n Холбогдох хурд: 150 мегабайт хүртэл\n Хамрах хүрээ: 15-20 метр\n Холбогдох төхөөрөмж: 128 хэрэглэгч\n WiFi 5\n Сарын төлбөр:\n Суурин байрлалд ашиглах 118,000₮\n Хөдөлгөөнт байдлаар ашиглах 291,221",
+      "price": 1650000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        228103,
+        228106
+      ],
+      "primaryCategoryId": 228103,
+      "brandId": 7147,
+      "brandName": "STARLINK",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "travel"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/018e0edda743ac.webp",
+      "images": [
+        "/images/products/018e0edda743ac.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-02-25T14:36:35.409Z"
+    },
+    {
+      "id": 607516,
+      "slug": "607516",
+      "sku": "ZM-607516",
+      "name": "DJI Osmo Mobile 7",
+      "description": "Гар утсанд зориулсан дүрс тогтворжуулагчийн шинэхэн загвар.",
+      "price": 258000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        228082,
+        228062
+      ],
+      "primaryCategoryId": 228082,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/0d92754770db2d.webp",
+      "images": [
+        "/images/products/0d92754770db2d.webp",
+        "/images/products/3bcf365edc19d9.webp",
+        "/images/products/0bd0a9d07f37bb.webp",
+        "/images/products/75b06e96f8d015.webp",
+        "/images/products/92585adabf0c41.webp",
+        "/images/products/11cc5a2d23712e.webp",
+        "/images/products/1573911f278632.webp",
+        "/images/products/4e2dc80b85dded.webp"
+      ],
+      "variants": [
+        {
+          "id": "1580851",
+          "name": "Сонголт 1",
+          "optionTitle": "Сонголт",
+          "price": 360000,
+          "stock": 0,
+          "inStock": false
+        },
+        {
+          "id": "1580850",
+          "name": "Сонголт 2",
+          "optionTitle": "Сонголт",
+          "price": 580000,
+          "stock": 0,
+          "inStock": false
+        }
+      ],
+      "videoUrl": null,
+      "createdAt": "2025-02-25T13:29:34.559Z"
+    },
+    {
+      "id": 607493,
+      "slug": "607493",
+      "sku": "ZM-607493",
+      "name": "DJI Air 3s Fly More Combo",
+      "description": "DJI брэндийн хагас мэргэжлийн ангиллын дрон. Бид үнэ төлбөргүй анхан шатны сургалт хийж өгдөг.\n Хайрцгандаа:\n Дэлгэцтэй удирдлага\n 3 батерей\n Цуваа цэнэглэгч\n Type C залгуур\n ND Filter set зэрэг дагалдаж ирнэ.",
+      "price": 5880000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        228062,
+        228084
+      ],
+      "primaryCategoryId": 228062,
+      "brandId": 5054,
+      "brandName": "DJI",
+      "worlds": [
+        "drone"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b95ba910f6345c.webp",
+      "images": [
+        "/images/products/b95ba910f6345c.webp",
+        "/images/products/d5e3e740ce4bcd.webp",
+        "/images/products/ce4d6db45359bc.webp",
+        "/images/products/fbf094fad68be2.webp",
+        "/images/products/f3661152779795.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2025-02-25T12:29:40.037Z"
+    },
+    {
+      "id": 416490,
+      "slug": "416490",
+      "sku": "20231230001",
+      "name": "Бүх төрлийн камер болон бусад хэрэгсэлд зориулсан бүс, мөрөвчний тогтоогч",
+      "description": "",
+      "price": 154000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        119777
+      ],
+      "primaryCategoryId": 119777,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera"
+      ],
+      "purposes": [
+        "vlogging"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/0447a1d438a798.webp",
+      "images": [
+        "/images/products/0447a1d438a798.webp",
+        "/images/products/aac6bf4547e126.webp",
+        "/images/products/5e3ebd9a9577f7.webp",
+        "/images/products/fe805aece09a16.webp",
+        "/images/products/8b10e53246c52f.webp",
+        "/images/products/e90a8cff6b46ea.webp",
+        "/images/products/ae9a00d5c2038b.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-30T06:14:17.273Z"
+    },
+    {
+      "id": 411803,
+      "slug": "411803",
+      "sku": "20231214003",
+      "name": "DJI Ronin-д зориулсан Камер босоо байрлалт оруулах L хэлбэрийн таваг",
+      "description": "",
+      "price": 90000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        136633,
+        119773,
+        119775,
+        119777
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "drone",
+        "camera",
+        "filmmaking",
+        "studio"
+      ],
+      "purposes": [
+        "aerial",
+        "travel",
+        "filmmaking",
+        "studio"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/39eee1420760f2.webp",
+      "images": [
+        "/images/products/39eee1420760f2.webp",
+        "/images/products/3c21a8e8367dfe.webp",
+        "/images/products/ed9f4e868db2bb.webp",
+        "/images/products/fc5b740a863453.webp",
+        "/images/products/1e842cf61b1f80.webp",
+        "/images/products/9852187bb535a6.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-14T05:59:29.602Z"
+    },
+    {
+      "id": 407912,
+      "slug": "407912",
+      "sku": "20231204006",
+      "name": "DJI RS 3 Mini-д зориулсан ус, тоос, доргионоос хамгаалах хатуулгатай",
+      "description": "",
+      "price": 66000,
+      "compareAtPrice": 110000,
+      "discountPercent": 40,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/4c2791519dc542.webp",
+      "images": [
+        "/images/products/4c2791519dc542.webp",
+        "/images/products/f069877d2d0973.webp",
+        "/images/products/dabf212523f96a.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-04T02:27:02.557Z"
+    },
+    {
+      "id": 407911,
+      "slug": "407911",
+      "sku": "20231204005",
+      "name": "DJI RS 3 Mini ронинд зориулсан ус, тоос, доргионы хамгаалалттай хатуу цүнх",
+      "description": "",
+      "price": 108000,
+      "compareAtPrice": 180000,
+      "discountPercent": 40,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "travel",
+        "filmmaking",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/6d446e84d46aa8.webp",
+      "images": [
+        "/images/products/6d446e84d46aa8.webp",
+        "/images/products/1dc3c06d40ed1e.webp",
+        "/images/products/e5319e9f23be09.webp",
+        "/images/products/c99c12b37dfbf7.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-04T02:25:35.072Z"
+    },
+    {
+      "id": 407901,
+      "slug": "407901",
+      "sku": "20231204003",
+      "name": "DJI Osmo Pocket 3 Standart зориулсан ус, тоос, доргионы хамгаалалттай хатуулгатай кэйс",
+      "description": "",
+      "price": 55000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "camera",
+        "studio"
+      ],
+      "purposes": [
+        "travel",
+        "vlogging",
+        "action"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/0be655644a89cb.webp",
+      "images": [
+        "/images/products/0be655644a89cb.webp",
+        "/images/products/d24c1290a5ae07.webp",
+        "/images/products/9f89d633a5b309.webp",
+        "/images/products/8c087604f90aa9.webp",
+        "/images/products/582e13ddd30809.webp",
+        "/images/products/ccf92994012644.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-04T02:23:13.143Z"
+    },
+    {
+      "id": 407900,
+      "slug": "407900",
+      "sku": "20231204002",
+      "name": "DJI Mic(микрофон)-д зориулсан ус, тоос, доргионы хамгаалалттай хагас хатуу гэр",
+      "description": "",
+      "price": 55000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        150950,
+        228060
+      ],
+      "primaryCategoryId": 150950,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "filmmaking"
+      ],
+      "purposes": [
+        "vlogging",
+        "filmmaking",
+        "action",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/0310cf8e0a7515.webp",
+      "images": [
+        "/images/products/0310cf8e0a7515.webp",
+        "/images/products/ff4cc6bed055ac.webp",
+        "/images/products/007d660ab7d07a.webp",
+        "/images/products/fb57bf01c0c6ae.webp",
+        "/images/products/21480e55626408.webp",
+        "/images/products/848f5392b5bc6f.webp",
+        "/images/products/2de20896f54f1b.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-12-04T02:22:00.271Z"
+    },
+    {
+      "id": 379089,
+      "slug": "379089",
+      "sku": "20230930008",
+      "name": "DJI RC PRO удирдлаганд зориулсан сүүдрэвч, хамгаалалт",
+      "description": "DJI RC PRO удирдлаганд зориулсан сүүдрэвч, хамгаалалт. Нарны гэрэл дэлгэц дээр гялайж харагдахаас хамгаалж сүүдэрлэж өгөхөөс гадна удирдлагын дэлгэцийг хамгаалах үүрэгтэй.",
+      "price": 60000,
+      "compareAtPrice": null,
+      "discountPercent": 0,
+      "inStock": false,
+      "stock": 0,
+      "categoryIds": [
+        228086
+      ],
+      "primaryCategoryId": 228086,
+      "brandId": 4299,
+      "brandName": "STARTRC",
+      "worlds": [
+        "studio"
+      ],
+      "purposes": [
+        "action",
+        "studio",
+        "podcast"
+      ],
+      "isBestseller": false,
+      "isFeatured": false,
+      "thumbnail": "/images/products/b1e01c8c2449da.webp",
+      "images": [
+        "/images/products/b1e01c8c2449da.webp",
+        "/images/products/7549194db7d565.webp",
+        "/images/products/dc4b677c02b8f9.webp",
+        "/images/products/c67b0985b05734.webp"
+      ],
+      "variants": [],
+      "videoUrl": null,
+      "createdAt": "2023-09-30T01:45:45.565Z"
+    }
+  ]
+}
