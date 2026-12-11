@@ -182,7 +182,7 @@ export default function HomePage() {
         <div className="zm-container">
           <div className="zm-photo-story-grid">
             {/* Large Behind-the-Scenes Creator Photograph + Floating Real Macro Product */}
-            <div>
+            <div style={{ position: "relative" }}>
               <div className="zm-story-frame">
                 <img
                   src="/images/scenes/creator-bts.webp"
@@ -197,26 +197,26 @@ export default function HomePage() {
                     background: "linear-gradient(to top, rgba(4,10,20,0.65) 0%, transparent 45%)",
                   }}
                 />
-                <Link href={`/products/${storyMacroProduct.id}`} className="zm-story-floating-macro">
-                  <div style={{ width: 64, height: 64, borderRadius: 12, background: "#ffffff", padding: 5, flexShrink: 0 }}>
-                    <img
-                      src={storyMacroProduct.thumbnail}
-                      alt={storyMacroProduct.name}
-                      loading="lazy"
-                      style={{ width: "100%", height: "100%", objectFit: "contain" }}
-                    />
-                  </div>
-                  <div style={{ minWidth: 0 }}>
-                    <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: "0.1em", color: "var(--cyan-soft)" }}>
-                      IN FRAME · 360° КАМЕР
-                    </div>
-                    <div style={{ fontSize: 13.5, fontWeight: 700, marginTop: 2 }}>{storyMacroProduct.name}</div>
-                    <div style={{ fontSize: 13, fontWeight: 800, color: "var(--amber-soft)", marginTop: 2 }}>
-                      {formatMnt(storyMacroProduct.price)}
-                    </div>
-                  </div>
-                </Link>
               </div>
+              <Link href={`/products/${storyMacroProduct.id}`} className="zm-story-floating-macro">
+                <div style={{ width: 64, height: 64, borderRadius: 12, background: "#ffffff", padding: 5, flexShrink: 0 }}>
+                  <img
+                    src={storyMacroProduct.thumbnail}
+                    alt={storyMacroProduct.name}
+                    loading="lazy"
+                    style={{ width: "100%", height: "100%", objectFit: "contain" }}
+                  />
+                </div>
+                <div style={{ minWidth: 0 }}>
+                  <div style={{ fontSize: 10, fontWeight: 800, letterSpacing: "0.1em", color: "var(--cyan-soft)" }}>
+                    IN FRAME · 360° КАМЕР
+                  </div>
+                  <div style={{ fontSize: 13.5, fontWeight: 700, marginTop: 2 }}>{storyMacroProduct.name}</div>
+                  <div style={{ fontSize: 13, fontWeight: 800, color: "var(--amber-soft)", marginTop: 2 }}>
+                    {formatMnt(storyMacroProduct.price)}
+                  </div>
+                </div>
+              </Link>
             </div>
 
             {/* Right Editorial Narrative + Curated Compact Camera Collection */}
